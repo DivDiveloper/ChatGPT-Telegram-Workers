@@ -795,7 +795,7 @@ export class ChatbotSessionDO {
 
     const url = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions";
     const bodyPayload: any = {
-      model: "gemini-3.8-flash",
+      model: "gemini-3.5-flash-lite",
       messages: messages.map((m) => ({
         role: m.role,
         content: m.content,
