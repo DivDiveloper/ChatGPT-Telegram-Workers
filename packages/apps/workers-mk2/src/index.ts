@@ -803,7 +803,7 @@ export class ChatbotSessionDO {
         ...(m.tool_call_id && { tool_call_id: m.tool_call_id }),
         ...(m.name && { name: m.name })
       })),
-      reasoning_effort: "medium",
+      reasoning_effort: "low",
       max_tokens: 7200
     };
 
