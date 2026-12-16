@@ -804,7 +804,7 @@ export class ChatbotSessionDO {
         ...(m.name && { name: m.name })
       })),
       reasoning_effort: "medium",
-      max_tokens: 1940
+      max_tokens: 7200
     };
 
     if (tools) bodyPayload.tools = tools;
